@@ -23,6 +23,8 @@ alias gco='git checkout'
 alias gcm='git commit -m'
 alias gpom='git push origin main'
 
+# https://www.eficode.com/blog/10-levels-of-git-aliases-beginner-to-intermediate-concepts
+alias frequentgit='history | cut -c 8- | grep git | sort | uniq -c  | sort -n -r | head -n 10'
 
 mknew() { mkdir $1 && cd $1; git init; echo "# $1" > README.md; touch .gitignore; }
 
