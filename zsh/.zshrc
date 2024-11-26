@@ -18,8 +18,11 @@ export EDITOR="/usr/local/bin/mate -w"
 # alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
 alias gcl='git clone'
 alias gs='git status'
-alias ga='git add'
+alias ga.='git add .'
 alias gco='git checkout'
+alias gcm='git commit -m'
+alias gpom='git push origin main'
+
 
 mknew() { mkdir $1 && cd $1; git init; echo "# $1" > README.md; touch .gitignore; }
 
