@@ -11,6 +11,10 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
+# docker config for ArchiveBox use
+# export DOCKER_DEFAULT_PLATFORM=linux/arm64/v8
+alias archivebox='docker compose run archivebox'
+
 alias emacs='$(/Applications/Emacs.app/Contents/MacOS/Emacs "$@")'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 
