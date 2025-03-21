@@ -35,3 +35,18 @@ alias frequentgit='history | cut -c 8- | grep git | sort | uniq -c  | sort -n -r
 mknew() { mkdir $1 && cd $1; git init; echo "# $1" > README.md; touch .gitignore; }
 
 rmdir() { rm -r $1; }
+
+[ -f "/Users/katielin/.ghcup/env" ] && . "/Users/katielin/.ghcup/env" # ghcup-env
+
+
+# https://zwbetz.com/how-to-change-your-zsh-shell-prompt/
+setopt PROMPT_SUBST
+
+format_curr_git_branch() {
+	local BRANCH=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
+	if [[ -n ${BRANCH} ]] ; then
+		echo "(${BRANCH})"
+	fi
+}
+
+export NEWLINE=$'\n'
