@@ -50,3 +50,6 @@ format_curr_git_branch() {
 }
 
 export NEWLINE=$'\n'
+
+# PROMPT='%F{#e0218A}%n%F{#21e0d8}@%m %F{#2be021}%1~ %# %F{reset_color}'
+PROMPT='%F{#e0218A}%n@%m %F{#2be021}%1~ %# %F{reset_color}'
