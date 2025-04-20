@@ -2,6 +2,7 @@
 	name = Katie Lin
 	email = katielin019@gmail.com
 [core]
-	excludesfile = /Users/katielin/.gitignore_global
-[color]
-	ui = true
+	editor = "nvim"
+    excludesfile = /Users/katielin/.gitignore_global
+[include]
+    path = ~/dotfiles/git/colors.config
