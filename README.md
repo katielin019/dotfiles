@@ -40,3 +40,5 @@ I created a directory called 'setup' but the only thing in there right now is a 
 Also, a reminder in case I forget (hopefully I won't): DO NOT INSTALL OH-MY-ZSH. It's very popular and it has a lot of bells and whistles, but when I installed it last time, it broke a bunch of stuff, so I don't think it's a worthwhile tradeoff.
 
 https://github.com/squk/dotfiles
+
+TMUX: https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/
