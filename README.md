@@ -11,6 +11,7 @@ I currently use a 13-inch, M1 Macbook Pro with 16GB of RAM. I use zsh as my defa
 - nvim
 - zsh
 - asdf
+- tmux
 
 ## stow commands
 1. To unstow: `stow -D <package>` or `stow --delete <package>`
@@ -29,6 +30,9 @@ $ stow nvim
 
 ### nvim config
 - https://www.khuedoan.com/posts/minimal-neovim-setup-from-scratch
+
+### tmux config
+- https://minhhh.github.io/posts/setup-tmux-with-vim-for-mac (used for quick setup, has additional details on (re)mapping commands, customizing the status bar, and more)
 
 ## notes for future self
 I use [asdf](https://asdf-vm.com/) to manage my ruby versions. I haven't used it for anything else as of yet, but I've enjoyed my experience with it, so I'd be open to using it to manage other tool versions.
