@@ -9,6 +9,8 @@ vim.opt.softtabstop = 0         -- Number of columns for a tab (?)
 vim.opt.expandtab = true		-- Convert tabs to spaces
 vim.opt.shiftwidth = 4			-- Number of spaces for each indentation
 
+vim.opt.smartindent = true      -- https://www.reddit.com/r/neovim/comments/101kqds/how_have_you_configured_indentation/
+
 -- UI config
 vim.opt.number = true			-- Enable line numbers
 vim.opt.relativenumber = true	-- Enable relative line numbers

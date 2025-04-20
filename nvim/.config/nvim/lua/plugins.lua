@@ -2,12 +2,27 @@ return {
 	-- the colorscheme should be available upon starting Neovim
 	{
 		"zootedb0t/citruszest.nvim",
-		lazy = false,
-		priority = 1000,
+		lazy = false, -- load this during startup
+		priority = 1000, -- load this before all other start plugins
 		config = function()
 			vim.cmd([[colorscheme citruszest]])
 		end,
 	},
+
+    {
+        "nvim-treesitter/nvim-treesitter",
+        build = ":TSUpdate",
+        config = function ()
+            local configs = require("nvim-treesitter.configs")
+
+            configs.setup({
+                ensure_installed = { "c", "css", "haskell", "html", "java", "javascript", "json", "lua", "python", "ruby", "swift", "typescript" },
+                sync_install = false,
+                highlight = { enable = true },
+                indent = { enable = false },
+            })
+        end
+    },
 
 	-- https://lazy.folke.io/spec/examples
 	{
@@ -19,9 +34,7 @@ return {
 			"hrsh7th/cmp-nvim-lsp",
 			"hrsh7th/cmp-buffer",
 		},
-		config = function()
-			-- ...
-		end,
+        opts = {}
 	},
 	
 	{
