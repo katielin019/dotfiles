@@ -4,18 +4,19 @@ vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 
 -- Tabs
-vim.opt.tabstop = 4
-vim.opt.softtabstop = 0
-vim.opt.shiftwidth = 4
-vim.opt.expandtab = false
+vim.opt.tabstop = 4				-- Number of spaces a tab represents
+vim.opt.softtabstop = 0         -- Number of columns for a tab (?)
+vim.opt.expandtab = true		-- Convert tabs to spaces
+vim.opt.shiftwidth = 4			-- Number of spaces for each indentation
 
 -- UI config
-vim.opt.number = true
-vim.opt.relativenumber = true
-vim.opt.cursorline = true
+vim.opt.number = true			-- Enable line numbers
+vim.opt.relativenumber = true	-- Enable relative line numbers
+vim.opt.cursorline = true       -- Highlight the current line
 vim.opt.splitbelow = true
 vim.opt.splitright = true
 vim.opt.showmode = true
+vim.opt.termguicolors = true    -- Enable 24-bit RGB colors
 
 -- Search
 vim.opt.incsearch = true
