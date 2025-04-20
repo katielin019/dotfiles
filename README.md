@@ -10,6 +10,7 @@ I currently use a 13-inch, M1 Macbook Pro with 16GB of RAM. I use zsh as my defa
 - git
 - nvim
 - zsh
+- asdf
 
 ## stow commands
 1. To unstow: `stow -D <package>` or `stow --delete <package>`
@@ -25,3 +26,15 @@ $ stow nvim
 ## config references
 ### git config
 - https://tylercipriani.com/blog/2016/09/21/git-config-include-and-colors/
+
+### nvim config
+- https://www.khuedoan.com/posts/minimal-neovim-setup-from-scratch
+
+## notes for future self
+I use [asdf](https://asdf-vm.com/) to manage my ruby versions. I haven't used it for anything else as of yet, but I've enjoyed my experience with it, so I'd be open to using it to manage other tool versions.
+
+I thought I used homebrew to install asdf but it doesn't seem like I did?? Kinda confused because I really doubt I compiled from source.
+
+I created a directory called 'setup' but the only thing in there right now is a bunch of notes and links for my future self. [This](https://henry.codes/writing/how-i-set-up-a-new-laptop/) may serve as a useful reference for automating my setup workflow in the future.
+
+Also, a reminder in case I forget (hopefully I won't): DO NOT INSTALL OH-MY-ZSH. It's very popular and it has a lot of bells and whistles, but when I installed it last time, it broke a bunch of stuff, so I don't think it's a worthwhile tradeoff.
