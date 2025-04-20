@@ -38,3 +38,5 @@ I thought I used homebrew to install asdf but it doesn't seem like I did?? Kinda
 I created a directory called 'setup' but the only thing in there right now is a bunch of notes and links for my future self. [This](https://henry.codes/writing/how-i-set-up-a-new-laptop/) may serve as a useful reference for automating my setup workflow in the future.
 
 Also, a reminder in case I forget (hopefully I won't): DO NOT INSTALL OH-MY-ZSH. It's very popular and it has a lot of bells and whistles, but when I installed it last time, it broke a bunch of stuff, so I don't think it's a worthwhile tradeoff.
+
+https://github.com/squk/dotfiles
