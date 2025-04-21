@@ -1,5 +1,5 @@
 return {
-	-- the colorscheme should be available upon starting Neovim
+	-- the color scheme should be available upon starting Neovim
 	{
 		"zootedb0t/citruszest.nvim",
 		lazy = false, -- load this during startup
@@ -8,7 +8,6 @@ return {
 			vim.cmd([[colorscheme citruszest]])
 		end,
 	},
-
     -- https://github.com/nvim-orgmode/orgmode
     {
         "nvim-orgmode/orgmode",
@@ -26,7 +25,6 @@ return {
             })
         end,
     },
-
     {
         "nvim-treesitter/nvim-treesitter",
         build = ":TSUpdate",
@@ -41,7 +39,14 @@ return {
             })
         end
     },
-
+    -- https://github.com/numToStr/Comment.nvim#configuration-optional
+    {
+        "numToStr/Comment.nvim",
+        opts = {
+            -- add any options here
+            -- mappings enabled by default
+        }
+    },
 	-- https://lazy.folke.io/spec/examples
 	{
 		"hrsh7th/nvim-cmp",
