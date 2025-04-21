@@ -17,6 +17,7 @@ alias archivebox='docker compose run archivebox'
 
 alias emacs='$(/Applications/Emacs.app/Contents/MacOS/Emacs "$@")'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
+alias view='open -a Firefox\ Developer\ Edition'
 
 # textmate shell support
 export EDITOR="/usr/local/bin/mate -w"
