@@ -9,22 +9,20 @@ return {
 		end,
 	},
     -- https://github.com/nvim-orgmode/orgmode
-    {
+    --[[ {
         "nvim-orgmode/orgmode",
         event = 'VeryLazy',
         ft = { 'org' },
         config = function()
-            -- setup orgmode
             require('orgmode').setup({
                 org_agenda_files = '~/org',
                 org_default_notes_file = '~/org/scratch.org',
             })
-
             require ('nvim-treesitter.configs').setup({
                 ignore_install = { 'org' },
             })
         end,
-    },
+    }, ]]
     {
         "nvim-treesitter/nvim-treesitter",
         build = ":TSUpdate",
