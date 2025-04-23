@@ -1,5 +1,14 @@
 ;; -*- mode: elisp -*-
 ;; _____________________________________________________________________________
+;; ____________________________________________________________________________
+;; Aquamacs custom-file warning:
+;; Warning: After loading this .emacs file, Aquamacs will also load
+;; customizations from `custom-file' (customizations.el). Any settings there
+;; will override those made here.
+;; Consider moving your startup settings to the Preferences.el file, which
+;; is loaded after `custom-file':
+;; ~/Library/Preferences/Aquamacs Emacs/Preferences
+;; _____________________________________________________________________________
 
 ;; Disable the splash screen (to enable it agin, replace the t with 0)
 (setq inhibit-splash-screen t)
@@ -10,6 +19,9 @@
 ;; Disable electric-indent-mode (auto-indentation of new lines)
 ;; https://emacs.stackexchange.com/questions/5939/how-to-disable-auto-indentation-of-new-lines
 (when (fboundp 'electric-indent-mode) (electric-indent-mode -1))
+
+;; https://stackoverflow.com/questions/60464/changing-the-default-folder-in-emacs
+(setq default-directory "~/org/")
 
 ;;;;Org mode configuration
 ;; Enable Org mode
