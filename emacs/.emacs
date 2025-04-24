@@ -71,7 +71,8 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(package-selected-packages
-   '(haskell-mode yasnippet sbt-mode lsp-ui lsp-metals flycheck company)))
+   '(company f flycheck haskell-mode lsp-metals lsp-ui org-roam sbt-mode
+	     yasnippet)))
 
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
@@ -84,3 +85,10 @@
     (setenv "PATH" (concat my-ghcup-path ":" (getenv "PATH")))
 	(add-to-list 'exec-path my-ghcup-path))
 
+
+;; https://melpa.org/#/getting-started
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+;; comment/uncomment this line to enable MELPA stable if desired. See `package-archive-priorities` and `package-pinned-packages`. Most users will not need or want this.
+;; (add-to-list 'package-archives '("melpa-stable" . "https://stable.melpa.org/packages/") t)
+(package-initialize)
