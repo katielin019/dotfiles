@@ -10,6 +10,7 @@ vim.opt.expandtab = true		-- Convert tabs to spaces
 vim.opt.shiftwidth = 4			-- Number of spaces for each indentation
 
 vim.opt.smartindent = true      -- https://www.reddit.com/r/neovim/comments/101kqds/how_have_you_configured_indentation/
+vim.opt.cindent = true          -- https://www.reddit.com/r/neovim/comments/1422uip/getting_ruby_indenting_working_with_lsp/
 
 -- UI config
 vim.opt.number = true			-- Enable line numbers
