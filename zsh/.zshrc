@@ -11,27 +11,17 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
-# docker config for ArchiveBox use
-# export DOCKER_DEFAULT_PLATFORM=linux/arm64/v8
-alias archivebox='docker compose run archivebox'
-
+# alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
 alias emacs='$(/Applications/Emacs.app/Contents/MacOS/Emacs "$@")'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias inspect='open -a Firefox\ Developer\ Edition'
 
+# docker config for ArchiveBox use
+# export DOCKER_DEFAULT_PLATFORM=linux/arm64/v8
+alias archivebox='docker compose run archivebox'
+
 # textmate shell support
 export EDITOR="/usr/local/bin/mate -w"
-
-# alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
-alias gcl='git clone'
-alias gs='git status'
-alias ga.='git add .'
-alias gco='git checkout'
-alias gcm='git commit -m'
-alias gpom='git push origin main'
-
-# https://www.eficode.com/blog/10-levels-of-git-aliases-beginner-to-intermediate-concepts
-alias frequentgit='history | cut -c 8- | grep git | sort | uniq -c  | sort -n -r | head -n 10'
 
 mknew() { mkdir $1 && cd $1; git init; echo "# $1" > README.md; touch .gitignore; }
 
