@@ -71,8 +71,7 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(package-selected-packages
-   '(company f flycheck haskell-mode lsp-metals lsp-ui org-roam sbt-mode
-	     yasnippet)))
+   '(company flycheck haskell-mode lsp-metals lsp-ui sbt-mode yasnippet)))
 
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
