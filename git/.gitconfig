@@ -17,3 +17,4 @@
 	d = diff
 	sw = switch
 	br = branch
+	co = checkout
