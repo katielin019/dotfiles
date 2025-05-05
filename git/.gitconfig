@@ -5,7 +5,7 @@
     path = ~/dotfiles/git/alt/.gitconfig
 [core]
 	editor = "nvim"
-    excludesfile = /Users/katielin/.gitignore_global
+    excludesfile = ~/dotfiles/git/.gitignore_global
 [include]
     path = ~/dotfiles/git/colors.config
 [alias]
