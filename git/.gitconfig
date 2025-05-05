@@ -9,7 +9,7 @@
 [include]
     path = ~/dotfiles/git/colors.config
 [alias]
-	st = status -sb
+	st = status
 	lo = log --oneline
 	last = log -1 HEAD --stat
 	cm = commit -m
