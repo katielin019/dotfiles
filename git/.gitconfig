@@ -18,3 +18,4 @@
 	sw = switch
 	br = branch
 	co = checkout
+	au = add --update
