@@ -3,6 +3,8 @@
 	email = katielin019@gmail.com
 [includeIf "gitdir:~/whitwaltman/**"] # https://stackoverflow.com/a/43654115 
     path = ~/dotfiles/git/alt/.gitconfig
+[includeIf "gitdir:~/htdocs/**"]
+    path = ~/dotfiles/git/alt/.gitconfig
 [core]
 	editor = "nvim"
     excludesfile = ~/dotfiles/git/.gitignore_global
