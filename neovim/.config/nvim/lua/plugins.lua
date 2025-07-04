@@ -8,6 +8,21 @@ return {
 			vim.cmd([[colorscheme citruszest]])
 		end,
 	},
+    {
+        "vimwiki/vimwiki",
+        init = function()
+            vim.g.vimwiki_list = {
+                {
+                    path = "~/vimwiki/",
+                    syntax = "markdown",
+                    ext = "md",
+                },
+            }
+            vim.g.vimwiki_global_ext = 0
+        end,
+        -- event = "BufEnter *.md", -- trigger event
+        -- keys = { "<leader>ww", "<leader>wt" }, -- trigger keys
+    },
     -- https://github.com/nvim-orgmode/orgmode
     --[[ {
         "nvim-orgmode/orgmode",
