@@ -67,6 +67,7 @@ call plug#begin()
 
 	" List your pligins here
 	Plug 'vimwiki/vimwiki'
+    Plug 'iamcco/markdown-preview.nvim', { 'do': 'cd app && npx --yes yarn install' }
 
 	" Reload the file or restart vim and then run:
 	"   :PlugInstall    - install plugins
@@ -75,3 +76,10 @@ call plug#begin()
 	"   :PlugClean      - remove plugins no longer in the list
 
 call plug#end()
+
+" MARKDOWN PREVIEW (https://github.com/iamcco/markdown-preview.nvim)
+let g:mkdp_auto_start = 0
+let g:mkdp_refresh_slow = 1
+
+nmap <C-s> <Plug>MarkdownPreview
+nmap <M-s> <Plug>MarkdownPreviewStop
