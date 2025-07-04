@@ -13,6 +13,7 @@ set showmode
 
 set cmdheight=1
 set laststatus=2
+set foldmethod=syntax
 syntax enable
 filetype on
 filetype indent on
@@ -45,15 +46,32 @@ set nocompatible
 filetype plugin on
 syntax on
 
+let g:vimwiki_list = [{'path': '~/whitwaltman/vimwiki/',
+			\ 'syntax': 'markdown', 'ext': 'md'}]
+
+let g:vimwiki_foldering = 'custom'
+let g:markdown_folding = 1
+let g:markdown_enable_folding = 1
+
+" more vimwiki config stuff (https://ovelny.sh/blog/switching-from-joplin-to-vimwiki/)
+let g:vimwiki_global_ext = 0
+hi VimwikiHeader1 cterm=bold gui=bold
+hi VimwikiHeader2 cterm=bold gui=bold
+hi VimwikiHeader3 cterm=bold gui=bold
+hi VimwikiHeader4 cterm=bold gui=bold
+hi VimwikiHeader5 cterm=bold gui=bold
+hi VimwikiHeader6 cterm=bold gui=bold
+
+" PLUGIN MANAGER
 call plug#begin()
 
-" List your pligins here
-Plug 'vimwiki/vimwiki'
+	" List your pligins here
+	Plug 'vimwiki/vimwiki'
 
-" Reload the file or restart vim and then run:
-"   :PlugInstall    - install plugins
-"   :PlugUpdate     - update plugins
-"   :PlugDiff       - review changes from last update
-"   :PlugClean      - remove plugins no longer in the list
+	" Reload the file or restart vim and then run:
+	"   :PlugInstall    - install plugins
+	"   :PlugUpdate     - update plugins
+	"   :PlugDiff       - review changes from last update
+	"   :PlugClean      - remove plugins no longer in the list
 
 call plug#end()
