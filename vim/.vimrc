@@ -23,7 +23,8 @@ set shiftwidth=4
 set softtabstop=0
 set tabstop=4
 set smarttab
-set nowrap
+" set nowrap
+set wrap
 
 set ai		" Auto indent
 set si		" Smart indent
@@ -49,7 +50,7 @@ syntax on
 let g:vimwiki_list = [{'path': '~/whitwaltman/vimwiki/',
 			\ 'syntax': 'markdown', 'ext': 'md'}]
 
-let g:vimwiki_foldering = 'custom'
+let g:vimwiki_folding = 'custom'
 let g:markdown_folding = 1
 let g:markdown_enable_folding = 1
 
@@ -68,6 +69,7 @@ call plug#begin()
 	" List your pligins here
 	Plug 'vimwiki/vimwiki'
     Plug 'iamcco/markdown-preview.nvim', { 'do': 'cd app && npx --yes yarn install' }
+    Plug 'vim-pandoc/vim-markdownfootnotes'
 
 	" Reload the file or restart vim and then run:
 	"   :PlugInstall    - install plugins
