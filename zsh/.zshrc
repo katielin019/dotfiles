@@ -1,36 +1,40 @@
-. "$HOME/.asdf/asdf.sh"
+# Homebrew first (preferred tools - python3, pip3)
+export PATH="/opt/homebrew/bin:$PATH"
 
-# append completions to fpath
+# TextMate shell support
+export PATH="/usr/local/bin:$PATH"
+export EDITOR="/usr/local/bin/mate -w"
+
+# Visual Studio Code CLI
+export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+
+# nvm setup
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+
+# asdf setup
+. "$HOME/.asdf/asdf.sh"
 fpath=(${ASDF_DIR}/completions $fpath)
-# initialise completions with ZSH's compinit
 autoload -Uz compinit && compinit
+
+# GHCup setup (Haskell)
+[ -f "/Users/katielin/.ghcup/env" ] && . "/Users/katielin/.ghcup/env"
+
+# ==================== #
 
 HISTSIZE=10000
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
-
-# alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
+# Aliases
 alias emacs='$(/Applications/Emacs.app/Contents/MacOS/Emacs "$@")'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias inspect='open -a Firefox\ Developer\ Edition'
+# alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
 
-# docker config for ArchiveBox use
-# export DOCKER_DEFAULT_PLATFORM=linux/arm64/v8
+# Docker config for ArchiveBox use
 alias archivebox='docker compose run archivebox'
 
-# textmate shell support
-export EDITOR="/usr/local/bin/mate -w"
-
-mknew() { mkdir $1 && cd $1; git init; echo "# $1" > README.md; touch .gitignore; }
-
-rmdir() { rm -r $1; }
-
-[ -f "/Users/katielin/.ghcup/env" ] && . "/Users/katielin/.ghcup/env" # ghcup-env
-
-
-# https://zwbetz.com/how-to-change-your-zsh-shell-prompt/
+# Prompt customization -- https://zwbetz.com/how-to-change-your-zsh-shell-prompt/
 setopt PROMPT_SUBST
 
 format_curr_git_branch() {
@@ -41,8 +45,6 @@ format_curr_git_branch() {
 }
 
 export NEWLINE=$'\n'
-
-# PROMPT='%F{#e0218A}%n%F{#21e0d8}@%m %F{#2be021}%1~ %# %F{reset_color}'
 PROMPT='%F{#e0218A}%-50<...<%~%<< %F{#2be021}%1 %# %F{reset_color}'
 
 # Created by `pipx` on 2025-07-31 18:26:12
