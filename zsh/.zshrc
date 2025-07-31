@@ -44,3 +44,6 @@ export NEWLINE=$'\n'
 
 # PROMPT='%F{#e0218A}%n%F{#21e0d8}@%m %F{#2be021}%1~ %# %F{reset_color}'
 PROMPT='%F{#e0218A}%-50<...<%~%<< %F{#2be021}%1 %# %F{reset_color}'
+
+# Created by `pipx` on 2025-07-31 18:26:12
+export PATH="$PATH:/Users/katielin/.local/bin"
