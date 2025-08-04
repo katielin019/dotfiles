@@ -8,36 +8,13 @@ return {
 			vim.cmd([[colorscheme citruszest]])
 		end,
 	},
-    -- {
-    --     "vimwiki/vimwiki",
-    --     init = function()
-    --         vim.g.vimwiki_list = {
-    --             {
-    --                 path = "~/whitwaltman/vimwiki/",
-    --                 syntax = "markdown",
-    --                 -- ext = "md"
-    --             },
-    --         }
-    --         vim.g.vimwiki_global_ext = 0
-    --     end,
-    --     -- event = "BufEnter *.md", -- trigger event
-    --     -- keys = { "<leader>ww", "<leader>wt" }, -- trigger keys
-    -- },
-    -- https://github.com/nvim-orgmode/orgmode
-    --[[ {
-        "nvim-orgmode/orgmode",
-        event = 'VeryLazy',
-        ft = { 'org' },
+    {
+        "neovim/nvim-lspconfig",
         config = function()
-            require('orgmode').setup({
-                org_agenda_files = '~/org',
-                org_default_notes_file = '~/org/scratch.org',
-            })
-            require ('nvim-treesitter.configs').setup({
-                ignore_install = { 'org' },
-            })
+            local lspconfig = require('lspconfig')
+            lspconfig.sourcekit.setup {}
         end,
-    }, ]]
+    },
     {
         "nvim-treesitter/nvim-treesitter",
         build = ":TSUpdate",
