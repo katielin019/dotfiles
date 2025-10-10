@@ -7,7 +7,7 @@
     path = ~/dotfiles/git/alt/.gitconfig
 [core]
 	editor = "nvim"
-    excludesfile = ~/dotfiles/git/.gitignore_global
+	excludesfile = /Users/katielin/.gitignore_global
 [include]
     path = ~/dotfiles/git/colors.config
 [alias]
@@ -21,3 +21,4 @@
 	br = branch
 	co = checkout
 	au = add --update
+	alias = config --get-regexp ^alias\\.

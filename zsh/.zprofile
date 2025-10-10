@@ -12,3 +12,4 @@ export PATH="$PATH:/Users/katielin/.local/bin"
 # https://sureshjoshi.com/development/zsh-prompts-that-dont-suck
 
 PROMPT="%{$(tput setaf 33)%}%2~ > %F{reset_color}"
+export PATH="/Applications/Sublime Text.app/Contents/SharedSupport/bin:$PATH"

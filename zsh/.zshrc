@@ -47,6 +47,7 @@ format_curr_git_branch() {
 export NEWLINE=$'\n'
 # https://robotmoon.com/zsh-prompt-generator/
 # PROMPT='%F{#e0218A}%-50<...<%~%<< %F{#2be021}%1 %# %F{reset_color}'
+PROMPT="%{$(tput setaf 213)%}%2~ > %F{reset_color}"
 
 # Created by `pipx` on 2025-07-31 18:26:12
 export PATH="$PATH:/Users/katielin/.local/bin"
