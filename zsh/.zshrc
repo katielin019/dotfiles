@@ -11,9 +11,6 @@ export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/b
 # Raspberry Pi Pico SDK
 export PICO_SDK_PATH="$HOME/development/pico-sdk"
 
-# Picotool binary
-export PATH="$HOME/development/picotool-2.2.0-a4:$PATH"
-
 # nvm setup
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
