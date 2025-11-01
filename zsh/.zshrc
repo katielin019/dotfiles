@@ -8,6 +8,9 @@ export EDITOR="/usr/local/bin/mate -w"
 # Visual Studio Code CLI
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 
+# Raspberry Pi Pico SDK
+export PICO_SDK_PATH="$HOME/development/pico-sdk"
+
 # nvm setup
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
