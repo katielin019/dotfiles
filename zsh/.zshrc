@@ -32,10 +32,10 @@ HISTSIZE=10000
 alias emacs='$(/Applications/Emacs.app/Contents/MacOS/Emacs "$@")'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias inspect='open -a Firefox\ Developer\ Edition'
-# alias (aliasname)="command" -- https://www.reddit.com/r/commandline/comments/wf7oju/comment/iiueisz
+alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
+alias archivebox='docker compose run archivebox' # Docker config for ArchiveBox use
 
-# Docker config for ArchiveBox use
-alias archivebox='docker compose run archivebox'
+# ==================== #
 
 # Prompt customization -- https://zwbetz.com/how-to-change-your-zsh-shell-prompt/
 setopt PROMPT_SUBST
@@ -54,3 +54,16 @@ PROMPT="%{$(tput setaf 213)%}%2~ > %F{reset_color}"
 
 # Created by `pipx` on 2025-07-31 18:26:12
 export PATH="$PATH:/Users/katielin/.local/bin"
+
+# ==================== #
+# shell function to "alias" npm uninstall
+npm() {
+    if [[ "$1" = "u" ]]; then
+        shift
+        command npm uninstall "$@"
+        echo "Cleaning up node_modules..."
+        command npm prune
+    else
+        command npm "$@"
+    fi
+}
