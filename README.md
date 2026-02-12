@@ -15,7 +15,7 @@ I currently use a 13-inch, M1 Macbook Pro with 16GB of RAM. I use zsh as my defa
 
 ## stow commands
 1. To unstow: `stow -D <package>` or `stow --delete <package>`
-2. To stow: (from inside dotfiles directory) `stow <package>/`
+2. To stow: (from inside dotfiles directory) `stow <package>`
 
 E.g.:
 ```
