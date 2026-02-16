@@ -1,5 +1,7 @@
-# Homebrew first (preferred tools - python3, pip3)
-export PATH="/opt/homebrew/bin:$PATH"
+# pyenv setup
+export PYENV_ROOT="$HOME/.pyenv"
+[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
 
 # TextMate shell support
 export PATH="/usr/local/bin:$PATH"
@@ -34,7 +36,6 @@ alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias inspect='open -a Firefox\ Developer\ Edition'
 alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
 alias archivebox='docker compose run archivebox' # Docker config for ArchiveBox use
-alias python='python3'
 
 # ==================== #
 
@@ -68,3 +69,8 @@ npm() {
         command npm "$@"
     fi
 }
+
+# ==================== #
+
+# Previously used to give Homebrew installations precedence; trying to make the switch to pyenv so I'm commenting this out for now
+# export PATH="/opt/homebrew/bin:$PATH"
