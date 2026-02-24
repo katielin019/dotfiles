@@ -10,6 +10,11 @@ return {
 	},
     {
         "neovim/nvim-lspconfig",
+        opts = {
+            servers = {
+                svelte = {},
+            },
+        },
         config = function()
             local lspconfig = require('lspconfig')
             lspconfig.sourcekit.setup {}
@@ -22,7 +27,7 @@ return {
             local configs = require("nvim-treesitter.configs")
 
             configs.setup({
-                ensure_installed = { "c", "css", "go", "haskell", "html", "java", "javascript", "json", "lua", "php", "python", "ruby", "swift", "typescript" },
+                ensure_installed = { "c", "css", "go", "haskell", "html", "java", "javascript", "json", "lua", "php", "python", "ruby", "svelte", "swift", "typescript" },
                 sync_install = false,
                 highlight = { enable = true },
                 indent = { enable = false },
@@ -58,4 +63,12 @@ return {
 			"nvim-treesitter/nvim-treesitter",
 		},
 	},
+    -- For enhanced TS support with Svelte
+    {
+        "williamboman/mason.nvim",
+        opts = function(_, opts)
+            opts.ensure_installed = opts.ensure_installed or {}
+            table.insert(opts.ensure_installed, 'svelte-language-server')
+        end,
+    },
 }

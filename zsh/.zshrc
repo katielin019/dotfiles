@@ -35,6 +35,7 @@ HISTSIZE=10000
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias inspect='open -a Firefox\ Developer\ Edition'
 alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
+alias l='ls -1 | grep -v "^[A-Z]"'
 alias archivebox='docker compose run archivebox' # Docker config for ArchiveBox use
 
 # ==================== #
@@ -74,3 +75,10 @@ npm() {
 
 # Previously used to give Homebrew installations precedence; trying to make the switch to pyenv so I'm commenting this out for now
 # export PATH="/opt/homebrew/bin:$PATH"
+
+# bun completions
+[ -s "/Users/katielin/.bun/_bun" ] && source "/Users/katielin/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
