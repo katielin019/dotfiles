@@ -26,11 +26,11 @@ return {
             local lsp = require('lspconfig')
 
             -- Set up servers
-            lsp.svelte.setup({})
-            lsp.sourcekit.setup({})
+            -- lsp.svelte.setup({})
+            -- lsp.sourcekit.setup({})
 
             -- To use the brand new 0.11 style 'vim.lsp.config'
-            -- vim.lsp.config('svelte', { cmd = { 'svelteserver', '--stdio' } })
+            vim.lsp.config('svelte', { cmd = { 'svelteserver', '--stdio' } })
         end,
     },
 
