@@ -21,7 +21,15 @@ vim.opt.splitright = true
 vim.opt.showmode = true
 vim.opt.termguicolors = true    -- Enable 24-bit RGB colors
 
+
 -- Search
 vim.opt.incsearch = true
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
+
+-- Set proper filetypes
+vim.filetype.add({
+    extension = {
+        html = "html",
+    },
+})
