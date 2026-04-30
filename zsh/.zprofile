@@ -13,3 +13,6 @@ export PATH="$PATH:/Users/katielin/.local/bin"
 
 PROMPT="%{$(tput setaf 33)%}%2~ > %F{reset_color}"
 export PATH="/Applications/Sublime Text.app/Contents/SharedSupport/bin:$PATH"
+
+# Added by Obsidian
+export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
