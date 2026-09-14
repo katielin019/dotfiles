@@ -41,10 +41,10 @@ return {
             local configs = require("nvim-treesitter.configs")
             configs.setup({
                 ensure_installed = {
-                    "c", "css", "go", "haskell", "html", "java",
-                    "javascript", "json", "lua", "markdown",
-                    "markdown_inline", "php", "python", "ruby",
-                    "svelte", "swift", "typescript"
+                    "c", "cpp", "css", "go", "haskell", "html",
+                    "java", "javascript", "json", "lua",
+                    "markdown", "markdown_inline", "php", "python", 
+                    "ruby", "svelte", "swift", "typescript"
                 },
                 sync_install = false,
                 highlight = { enable = true },
