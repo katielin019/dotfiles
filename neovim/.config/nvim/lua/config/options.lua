@@ -31,5 +31,6 @@ vim.opt.smartcase = true
 vim.filetype.add({
     extension = {
         html = "html",
+        p8 = "lua",     -- Treats .p8 files as Lua for syntax highlighting
     },
 })

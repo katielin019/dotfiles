@@ -33,10 +33,7 @@ HISTSIZE=10000
 # Aliases
 # alias emacs='/Applications/Emacs.app/Contents/MacOS/Emacs'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
-alias inspect='open -a Firefox\ Developer\ Edition'
 alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
-alias l='ls -1 | grep -v "^[A-Z]"'
-alias archivebox='docker compose run archivebox' # Docker config for ArchiveBox use
 
 # ==================== #
 
