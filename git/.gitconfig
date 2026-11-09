@@ -1,15 +1,17 @@
 [user]
 	name = Katie Lin
-	email = katielin019@gmail.com
-[includeIf "gitdir:~/whitwaltman/**"] # https://stackoverflow.com/a/43654115 
-    path = ~/dotfiles/git/alt/.gitconfig
-[includeIf "gitdir:~/htdocs/**"]
-    path = ~/dotfiles/git/alt/.gitconfig
+    email = katielin019@gmail.com
+
+[includeIf "gitdir:~/Code/whitwaltman/**"] # https://stackoverflow.com/a/43654115 
+    path = ~/.dotfiles/git/.gitconfig-alt
+
 [core]
 	editor = "nvim"
-	excludesfile = /Users/katielin/.gitignore_global
+    excludesfile = /Users/katielin/.gitignore_global
+
 [include]
-    path = ~/dotfiles/git/colors.config
+    path = ~/.config/git/colors.config
+
 [alias]
 	st = status
 	lo = log --oneline
