@@ -10,9 +10,6 @@ export EDITOR="/usr/local/bin/mate -w"
 # Visual Studio Code CLI
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 
-# Raspberry Pi Pico SDK
-export PICO_SDK_PATH="$HOME/development/pico-sdk"
-
 # nvm setup
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
@@ -31,7 +28,6 @@ autoload -Uz compinit && compinit
 HISTSIZE=10000
 
 # Aliases
-# alias emacs='/Applications/Emacs.app/Contents/MacOS/Emacs'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
 alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
 
@@ -66,6 +62,20 @@ npm() {
     else
         command npm "$@"
     fi
+}
+
+# shell function to create new scratch directories
+scratch() {
+    local base="$HOME/Scratch/$(date +%Y-%m-%d)"
+    local dir="$base"
+    local n=2
+
+    while [[ -e "$dir" ]]; do
+        dir="${base}-${n}"
+        (( n++ ))
+    done
+
+    mkdir -p "$dir" && cd "$dir"
 }
 
 # ==================== #
