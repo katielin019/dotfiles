@@ -29,7 +29,7 @@ HISTSIZE=10000
 
 # Aliases
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
-alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
+alias now='date +"%Y-%m-%dT%H:%M:%Sz"'
 
 # ==================== #
 
