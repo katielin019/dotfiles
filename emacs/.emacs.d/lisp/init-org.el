@@ -5,9 +5,12 @@
 ;;; Files and directories
 
 (setq org-directory "~/org/")
-(setq org-agenda-files '("~/org"))
+(setq org-agenda-files '("~/org/calendar.org"
+                         "~/org/routines.org"
+                         "~/org/inbox.org"
+                         "~/org/log.org"))
 (setq org-default-notes-file
-      (expand-file-name "capture.org" org-directory))
+      (expand-file-name "inbox.org" org-directory))
 
 ;;; Task management
 
