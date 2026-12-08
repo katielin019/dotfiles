@@ -58,20 +58,24 @@
 
 ;; task styling
 (after! org
+        ;; CANCELLED keyword
         (defface my/org-cancelled
             '((t (:foreground "#9399a4"
                   :weight bold
                   :strike-through t)))
-            "Face for cancelled Org tasks.")
+            "Face for cancelled Org task keywords.")
 
         (setf (alist-get "CANCELLED"
                          org-todo-keyword-faces
                          nil nil #'equal)
               'my/org-cancelled)
-
-        (custom-set-faces!
-            '(org-headline-done :inherit default :foreground unspecified)))
-
+        
+        ;; CANCELLED headline
+        (font-lock-add-keywords
+          'org-mode
+          '(("^\\*+ +CANCELLED +\\(.*\\)$"
+             1 '(:inherit default :weight bold) prepend))
+          'append))
 
 ;; filter org-agenda
 (after! org-agenda
