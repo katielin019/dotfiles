@@ -39,19 +39,19 @@
               org-default-notes-file
               (expand-file-name "inbox.org" org-directory)))
 
+
 ;; preserve habit tracking
 (after! org
         (add-to-list 'org-modules 'org-habit)
         (require 'org-habit))
 
 ;; task management
-(setq org-log-done 'time)
+(after! org
+        (setq org-log-done 'time))
 
-(setq org-todo-keywords
-      '((sequence "TODO(t)" "NEXT(n)" "WAITING(w)" "|" "DONE(d)" "CANCELLED(c@)")))
-
-;; editing and appearance
-(setq org-hide-emphasis-markers t)
-
-(setq org-todo-keyword-faces
-      '(("CANCELLED" . (:foreground "gray" :weight bold))))
+(after! org
+        (setq org-todo-keywords
+            '((sequence 
+                "TODO(t)" "NEXT(n)" "WAITING(w)"
+                "|"
+                "DONE(d)" "CANCELLED(c@)"))))
