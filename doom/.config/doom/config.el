@@ -1,3 +1,9 @@
+;; startup
+(setq default-directory "~/org/")
+
+;; set initial frame size
+(add-to-list 'initial-frame-alist '(fullscreen . maximized))
+
 ;; theme and fonts
 (setq doom-theme 'modus-operandi)
 
@@ -37,3 +43,15 @@
 (after! org
         (add-to-list 'org-modules 'org-habit)
         (require 'org-habit))
+
+;; task management
+(setq org-log-done 'time)
+
+(setq org-todo-keywords
+      '((sequence "TODO(t)" "NEXT(n)" "WAITING(w)" "|" "DONE(d)" "CANCELLED(c@)")))
+
+;; editing and appearance
+(setq org-hide-emphasis-markers t)
+
+(setq org-todo-keyword-faces
+      '(("CANCELLED" . (:foreground "gray" :weight bold))))
