@@ -89,4 +89,9 @@ scratch() {
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+
+# ???
 . "/Users/katielin/.deno/env"
+
+# Doom Emacs
+export PATH="$HOME/.config/emacs/bin:$PATH"
