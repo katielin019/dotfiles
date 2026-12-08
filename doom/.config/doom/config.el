@@ -55,3 +55,9 @@
                 "TODO(t)" "NEXT(n)" "WAITING(w)"
                 "|"
                 "DONE(d)" "CANCELLED(c@)"))))
+
+;; filter org-agenda
+(after! org-agenda
+        (setq org-agenda-skip-function-global
+              (lambda ()
+                (org-agenda-skip-entry-if 'todo '("CANCELLED")))))
