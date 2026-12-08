@@ -56,8 +56,28 @@
                 "|"
                 "DONE(d)" "CANCELLED(c@)"))))
 
+;; task styling
+(after! org
+        (defface my/org-cancelled
+            '((t (:foreground "#9399a4"
+                  :weight bold
+                  :strike-through t)))
+            "Face for cancelled Org tasks.")
+
+        (setf (alist-get "CANCELLED"
+                         org-todo-keyword-faces
+                         nil nil #'equal)
+              'my/org-cancelled)
+
+        (custom-set-faces!
+            '(org-headline-done :inherit default :foreground unspecified)))
+
+
 ;; filter org-agenda
 (after! org-agenda
         (setq org-agenda-skip-function-global
               (lambda ()
                 (org-agenda-skip-entry-if 'todo '("CANCELLED")))))
+
+;; modeline settings
+(setq doom-modeline-buffer-file-name-style 'relative-to-project)
