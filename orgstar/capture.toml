@@ -1,0 +1,17 @@
+[[template]]
+key = "t"
+name = "Task"
+file = "inbox.org"
+template = "* TODO %?\n%U"
+
+[[template]]
+key = "l"
+name = "Log activity"
+file = "log.org"
+template = "* %U %?"
+
+[[template]]
+key = "e"
+name = "Event"
+file = "calendar.org"
+template = "* %?\n%^t"
