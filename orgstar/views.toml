@@ -1,0 +1,4 @@
+[[view]]
+name = "Agenda"
+type = "agenda"
+skip-entry-if = "'todo '(\"CANCELLED\")"
