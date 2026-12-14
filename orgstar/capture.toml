@@ -1,14 +1,20 @@
 [[template]]
-key = "t"
-name = "Task"
-file = "inbox.org"
-template = "* TODO %?\n%U"
+key = "x"
+name = "Thought"
+file = "thoughts.org"
+template = "* %U %?"
 
 [[template]]
 key = "l"
 name = "Log activity"
 file = "log.org"
 template = "* %U %?"
+
+[[template]]
+key = "t"
+name = "Task"
+file = "inbox.org"
+template = "* TODO %?\n%U"
 
 [[template]]
 key = "e"
