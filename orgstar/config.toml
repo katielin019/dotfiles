@@ -13,8 +13,8 @@ org-hide-emphasis-markers = true  # hide *bold* and =code= markers when markup i
 org-pretty-entities = true  # \alpha shows as α and x_{1} is lowered when markup is hidden
 org-todo-keywords = "TODO | DONE CANCELLED(!)"  # for files without #+TODO, in #+TODO syntax, one sequence per line (\n); keys in parentheses turn on fast selection; read at launch
 org-log-done = "time"  # nil, time (CLOSED when done) or note (CLOSED and a note)
-org-log-reschedule = "nil"  # nil, time or note: log changing or removing a SCHEDULED date
-org-log-redeadline = "nil"  # nil, time or note: log changing or removing a DEADLINE
+org-log-reschedule = "time"  # nil, time or note: log changing or removing a SCHEDULED date
+org-log-redeadline = "time"  # nil, time or note: log changing or removing a DEADLINE
 org-log-into-drawer = ""  # the drawer state notes go in ("LOGBOOK" is Emacs's t); "" for none
 org-enforce-todo-dependencies = false  # an entry can't be done before its TODO children, or under an ORDERED parent before its earlier siblings
 org-enforce-todo-checkbox-dependencies = false  # an entry can't be done while it has unchecked boxes
@@ -38,18 +38,18 @@ org-roam-dailies-directory = "daily/"  # the folder daily notes are in, relative
 org-roam-dailies-file = "%<%Y-%m-%d>.org"  # a daily note's file name; %<...> formats the date as format-time-string does
 org-roam-dailies-head = "#+title: %<%Y-%m-%d>\n"  # what a new daily note starts with, under its ID
 org-roam-dailies-entry = "* %?"  # the capture template Capture to Daily Note files
-notes-package = "org-roam"  # whose conventions Find Node, Insert Node Link and the daily-note commands follow: org-roam or denote
+notes-package = "denote"  # whose conventions Find Node, Insert Node Link and the daily-note commands follow: org-roam or denote
 denote-directory = ""  # the folders of Denote notes, separated by :, new notes going in the first; empty for the first folder
 denote-silo-directories = ""  # the folders New Note in Silo and Find Note in Silo choose from, separated by :; empty for denote-directory's
-denote-journal-directory = "journal"  # the folder denote-journal entries are in, relative to denote-directory
-denote-journal-keyword = "journal"  # the keyword journal entries have
+denote-journal-directory = ""  # the folder denote-journal entries are in, relative to denote-directory
+denote-journal-keyword = ""  # the keyword journal entries have
 denote-file-type = "org"  # the file type of new Denote notes: org, markdown-yaml, markdown-toml or text
 denote-prompts = "title keywords"  # what a new Denote note asks, in order, separated by spaces: title keywords subdirectory date template signature
 denote-sequence-scheme = "numeric"  # how denote-sequence numbers notes: numeric (1=1=2), alphanumeric (1a2) or alphanumeric-delimited (1=a2)
-denote-journal-interval = "daily"  # how long one denote-journal entry lasts: daily, weekly, monthly or yearly
+denote-journal-interval = "yearly"  # how long one denote-journal entry lasts: daily, weekly, monthly or yearly
 denote-journal-title-format = "%A %-e %B %Y %H:%M"  # a journal entry's title; a format-time-string format
-org-journal-dir = "journal/"  # the folder org-journal files are in, relative to the first folder unless absolute
-org-journal-file-type = "daily"  # how many days one journal file holds: daily, weekly, monthly or yearly
+org-journal-dir = ""  # the folder org-journal files are in, relative to the first folder unless absolute
+org-journal-file-type = "yearly"  # how many days one journal file holds: daily, weekly, monthly or yearly
 org-journal-start-on-weekday = 1  # the day weekly journal files start on, 1 Monday to 7 Sunday
 org-journal-file-format = "%Y%m%d"  # a journal file's name, a format-time-string format of its first day
 org-journal-date-format = "%A, %x"  # a journal entry's date heading, a format-time-string format
@@ -163,8 +163,8 @@ line-spacing = 2  # points between lines
 text-width = 0  # the widest the text runs, in columns, centred in a wider editor; 0 for the whole width
 heading-size-step = 1  # points a heading is larger than the level below; level 4 and deeper are body size
 theme-file = ""  # a theme in its own file in this folder, under the colors set here; colors: see default-theme.toml
-light-theme = "default-light"  # the built-in theme for the light appearance: default-light, solarized-light, gruvbox-light, modus-operandi, catppuccin-latte, tomorrow or paper
-dark-theme = "default-dark"  # the built-in theme for the dark appearance: default-dark, solarized-dark, gruvbox-dark, modus-vivendi, catppuccin-mocha, nord, dracula, tokyo-night or doom-one
+light-theme = "tomorrow"  # the built-in theme for the light appearance: default-light, solarized-light, gruvbox-light, modus-operandi, catppuccin-latte, tomorrow or paper
+dark-theme = "tokyo-night"  # the built-in theme for the dark appearance: default-dark, solarized-dark, gruvbox-dark, modus-vivendi, catppuccin-mocha, nord, dracula, tokyo-night or doom-one
 
 [orgstar]
 save = "automatic"  # automatic (1 s after typing stops) or explicit (only with ⌘S)

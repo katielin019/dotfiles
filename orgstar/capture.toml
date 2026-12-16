@@ -1,8 +1,8 @@
 [[template]]
-key = "x"
-name = "Thought"
-file = "thoughts.org"
-template = "* %U %?"
+key = "t"
+name = "Task"
+file = "inbox.org"
+template = "* TODO %?\n%U"
 
 [[template]]
 key = "l"
@@ -11,10 +11,17 @@ file = "log.org"
 template = "* %U %?"
 
 [[template]]
-key = "t"
-name = "Task"
-file = "inbox.org"
-template = "* TODO %?\n%U"
+key = "j"
+name = "Log by day"
+file = "journal-test.org"
+datetree = true
+template = "* %<%H:%M> %?"
+
+[[template]]
+key = "x"
+name = "Thought"
+file = "thoughts.org"
+template = "* %U %?"
 
 [[template]]
 key = "e"
