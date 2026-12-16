@@ -5,15 +5,9 @@ file = "inbox.org"
 template = "* TODO %?\n%U"
 
 [[template]]
-key = "l"
-name = "Log activity"
-file = "log.org"
-template = "* %U %?"
-
-[[template]]
 key = "j"
-name = "Log by day"
-file = "journal-test.org"
+name = "Journal entry"
+file = "journal.org"
 datetree = true
 template = "* %<%H:%M> %?"
 
