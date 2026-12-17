@@ -6,19 +6,19 @@ template = "* TODO %?\n%U"
 
 [[template]]
 key = "j"
-name = "Journal entry"
+name = "Journal"
 file = "journal.org"
 datetree = true
 template = "* %<%H:%M> %?"
-
-[[template]]
-key = "x"
-name = "Thought"
-file = "thoughts.org"
-template = "* %U %?"
 
 [[template]]
 key = "e"
 name = "Event"
 file = "calendar.org"
 template = "* %?\n%^t"
+
+[[template]]
+key = "x"
+name = "Thought"
+file = "thoughts.org"
+template = "* %U %?"
