@@ -18,7 +18,7 @@ org-log-redeadline = "time"  # nil, time or note: log changing or removing a DEA
 org-log-into-drawer = ""  # the drawer state notes go in ("LOGBOOK" is Emacs's t); "" for none
 org-enforce-todo-dependencies = false  # an entry can't be done before its TODO children, or under an ORDERED parent before its earlier siblings
 org-enforce-todo-checkbox-dependencies = false  # an entry can't be done while it has unchecked boxes
-org-archive-location = "%s_archive::"  # where Archive Subtree moves an entry without an ARCHIVE property or #+ARCHIVE: file::heading, %s the file's name
+org-archive-location = "archive.org::"
 org-export-default-language = "en"  # the language of exports without #+LANGUAGE and of clock tables without :lang, such as "de"
 org-use-tag-inheritance = "t"  # t, nil, tags that inherit separated by spaces, or a regexp in braces such as "{^@}"
 org-tags-exclude-from-inheritance = ""  # tags that never inherit, separated by spaces
@@ -121,7 +121,13 @@ org-pomodoro-manual-break = false  # a finished pomodoro runs on in overtime unt
 org-pomodoro-clock-break = false  # the clock keeps running through the break
 org-pomodoro-keep-killed-pomodoro-time = false  # killing a pomodoro clocks out instead of canceling the clock
 org-pomodoro-ask-upon-killing = true  # Pomodoro asks before killing the running one
-org-refile-targets = ""  # as Lisp: ((nil :maxlevel . 3) (org-agenda-files :tag . "project")); "" offers headings to level 3 in every file
+org-refile-targets = """
+(("inbox.org" :maxlevel . 3)
+ ("open_loops.org" :maxlevel . 3)
+ ("calendar.org" :maxlevel . 3)
+ ("routines.org" :maxlevel . 3))
+"""
+# org-refile-targets = ""  # as Lisp: ((nil :maxlevel . 3) (org-agenda-files :tag . "project")); "" offers headings to level 3 in every file
 org-refile-use-outline-path = "file"  # how targets are named: nil, t, file, full-file-path, buffer-name or title
 org-refile-allow-creating-parent-nodes = "nil"  # a target typed as parent/new adds the heading: t, confirm (asks first) or nil
 org-agenda-files = ""  # files and folders the agenda reads, separated by \n; a file that isn't .org lists more, one per line; "" reads the folders' files
@@ -146,7 +152,7 @@ tags = "urgency-down category-keep"  # tag and property matches
 search = "category-keep"  # text search
 
 [org-stuck-projects]
-match = "+LEVEL=2/-DONE"  # the entries that are projects, as a tag and property match
+match = "+LEVEL=2+CATEGORY=\"open_loops\"/-DONE-CANCELLED"  # the entries that are projects, as a tag and property match
 todo = "TODO NEXT NEXTACTION"  # a heading in the project with one of these keywords unsticks it; * for any open keyword
 tags = ""  # a heading in the project with one of these tags unsticks it; * for any tag
 regexp = ""  # text in the project matching this Emacs regexp unsticks it
@@ -183,8 +189,8 @@ tab-bar = false  # a tab for each open buffer above the editor (View ▸ Show Ta
 show-markup = false  # show link brackets and emphasis markers (View ▸ Show Markup)
 typewriter-scrolling = false  # keep the caret's line at typewriter-position in the window as you type and move (View ▸ Typewriter Scrolling)
 typewriter-position = 50  # where typewriter scrolling keeps the caret's line, in percent of the window's height from its top
-focus-mode = false  # dim all text but the caret's paragraph, sentence or subtree (View ▸ Focus Mode)
-focus-unit = "paragraph"  # what focus mode keeps bright: paragraph, sentence or subtree
+focus-mode = true  # dim all text but the caret's paragraph, sentence or subtree (View ▸ Focus Mode)
+focus-unit = "subtree"  # what focus mode keeps bright: paragraph, sentence or subtree
 show-hidden-files = true  # list dotfiles and dot folders in your folders
 ignored-folders = ".Spotlight-V100 .Trash .build .bzr .cache .fseventsd .git .gradle .hg .jj .mypy_cache .next .pytest_cache .stfolder .stversions .svn .terraform .tox .venv node_modules"  # folder names never listed or searched, separated by spaces
 agenda-include-subfolders = false  # the agenda reads org files in subfolders too

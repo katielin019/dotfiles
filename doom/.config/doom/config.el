@@ -83,5 +83,11 @@
               (lambda ()
                 (org-agenda-skip-entry-if 'todo '("CANCELLED")))))
 
+;; set archive location
+(after! org
+        (setq org-archive-location
+              (concat (file-name-as-directory org-directory)
+                      "archive.org::")))
+
 ;; modeline settings
 (setq doom-modeline-buffer-file-name-style 'relative-to-project)
