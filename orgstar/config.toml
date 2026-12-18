@@ -124,6 +124,7 @@ org-pomodoro-ask-upon-killing = true  # Pomodoro asks before killing the running
 org-refile-targets = """
 (("inbox.org" :maxlevel . 3)
  ("open_loops.org" :maxlevel . 3)
+ ("later.org" :maxlevel . 3)
  ("calendar.org" :maxlevel . 3)
  ("routines.org" :maxlevel . 3))
 """
@@ -189,7 +190,7 @@ tab-bar = false  # a tab for each open buffer above the editor (View ▸ Show Ta
 show-markup = false  # show link brackets and emphasis markers (View ▸ Show Markup)
 typewriter-scrolling = false  # keep the caret's line at typewriter-position in the window as you type and move (View ▸ Typewriter Scrolling)
 typewriter-position = 50  # where typewriter scrolling keeps the caret's line, in percent of the window's height from its top
-focus-mode = true  # dim all text but the caret's paragraph, sentence or subtree (View ▸ Focus Mode)
+focus-mode = false  # dim all text but the caret's paragraph, sentence or subtree (View ▸ Focus Mode)
 focus-unit = "subtree"  # what focus mode keeps bright: paragraph, sentence or subtree
 show-hidden-files = true  # list dotfiles and dot folders in your folders
 ignored-folders = ".Spotlight-V100 .Trash .build .bzr .cache .fseventsd .git .gradle .hg .jj .mypy_cache .next .pytest_cache .stfolder .stversions .svn .terraform .tox .venv node_modules"  # folder names never listed or searched, separated by spaces
